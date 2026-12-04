@@ -9,7 +9,7 @@ Examples
 "2259" --> "23rd"
 "1124" --> "12th"
 "2000" --> "20th"
-StringsAlgorithmsDate Time
+Strings     Algorithms     Date Time
 */
 
 // function whatCentury(year){
